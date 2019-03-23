@@ -42,3 +42,6 @@ I am not sure how much does it take to fullfill all of these tasks. Maybe about 
 - [x] 4. Being stable (no crashing, no logical errors) is desired.
 - [ ] 5. Being friendly and having nice UI is desired.
   * I don't know. In my opinion it is good for a two-days-work projects.
+
+## Video
+[The link to the video](https://www.aparat.com/v/g9aTh)
