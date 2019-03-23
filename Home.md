@@ -3,7 +3,7 @@
 The technologies have been used in the project:
 
 ### Backend
-* NodeJs - v1.15.3
+* NodeJs - v10.15.3
 * ExpressJs - v4.15.2
 * Passport - v0.4.0
 * JWT (Json Web Token)
